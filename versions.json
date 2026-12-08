@@ -14,7 +14,8 @@
         "Onglet « Boîte » renommé « Demandes » ; 3 onglets : Demandes, Activité, Réglages.",
         "Bouton « Modifier » supprimé de la conversation : il reste « Valider et envoyer » et le pouce bas.",
         "Écran « Côté patron, sur WhatsApp » retiré du parcours : WhatsApp reste hors app (annotations).",
-        "Fond ivoire #F5F2EC forcé, même quand l'appareil ou l'application hôte est en thème sombre."
+        "Fond ivoire #F5F2EC forcé, même quand l'appareil ou l'application hôte est en thème sombre.",
+        "Animations du logo affinées : Bonjour, Je réfléchis et Idle à la même échelle ; à l'ouverture, séquence en coupes franches (Bonjour 2,2 s, pose tenue 1 s, Je réfléchis, puis Idle en boucle)."
       ],
       "ajouts": [
         "Accueil : logo en grand, une phrase (« Vos clients ont une réponse à toute heure, vous gardez le dernier mot. ») et un seul bouton « Commencer ».",
@@ -23,7 +24,7 @@
         "Échelle de confiance 0 → 1 → 2 de haut en bas, niveaux verrouillés grisés.",
         "Réglages : « Manière de répondre » en premier, « Règles apprises » tout en haut ; une carte par règle.",
         "Feedback : icône dans l'en-tête de chaque écran, feuille (type, message, capture en option), confirmation.",
-        "Animations validées de la mascotte : Idle V2, Bonjour V4, Je réfléchis V6, Salto du chapeau V5."
+        "Animations validées de la mascotte : Idle V8, Bonjour V8, Je réfléchis V6, Salto du chapeau V5."
       ],
       "liens": [
         { "libelle": "Ouvrir le prototype jouable", "href": "./v1/", "type": "interne", "principal": true },

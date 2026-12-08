@@ -1,5 +1,5 @@
 /* Monsieur Oui · service worker hors ligne (prototype, données fictives) */
-const VERSION = 'mo-6d9c0970be';
+const VERSION = 'mo-3d6679f3f3';
 const ASSETS = [
   "./.nojekyll",
   "./README.md",
@@ -43,8 +43,8 @@ const ASSETS = [
   "./v0/ecrans/12-alerte-recap-whatsapp.png",
   "./v0/index.html",
   "./v0/planche-v0-vers-v1.png",
-  "./v1/anim/bonjour-v4.svg",
-  "./v1/anim/idle-v2.svg",
+  "./v1/anim/bonjour-v8.svg",
+  "./v1/anim/idle-v8.svg",
   "./v1/anim/reflechit-v6.svg",
   "./v1/anim/salto-v5.svg",
   "./v1/app.js",
