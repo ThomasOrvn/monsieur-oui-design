@@ -1,0 +1,66 @@
+{
+  "reference": "v1",
+  "note": "Toutes les données montrées (Le Comptoir des Archives, Clara, chiffres) sont fictives.",
+  "versions": [
+    {
+      "id": "v1",
+      "nom": "V1",
+      "date": "8 décembre 2026",
+      "statut": "reference",
+      "etiquette": "Version de référence",
+      "resume": "Prototype jouable de la PWA : onboarding en 3 étapes, Demandes, conversation et validation, Activité, Réglages, règles apprises et feedback.",
+      "corrections": [
+        "Cockpit retiré : Demandes devient l'écran d'arrivée, avec l'accueil personnalisé « Bonsoir, Clara. ».",
+        "Onglet « Boîte » renommé « Demandes » ; 3 onglets : Demandes, Activité, Réglages.",
+        "Bouton « Modifier » supprimé de la conversation : il reste « Valider et envoyer » et le pouce bas.",
+        "Écran « Côté patron, sur WhatsApp » retiré du parcours : WhatsApp reste hors app (annotations).",
+        "Fond ivoire #F5F2EC forcé, même quand l'appareil ou l'application hôte est en thème sombre."
+      ],
+      "ajouts": [
+        "Accueil : logo en grand, une phrase (« Vos clients ont une réponse à toute heure, vous gardez le dernier mot. ») et un seul bouton « Commencer ».",
+        "Bouton « Voir mes demandes » à la fin de l'étape 3.",
+        "Badges de canal avec icône et libellé (E-mail, Instagram, WhatsApp), une teinte par canal.",
+        "Échelle de confiance 0 → 1 → 2 de haut en bas, niveaux verrouillés grisés.",
+        "Réglages : « Manière de répondre » en premier, « Règles apprises » tout en haut ; une carte par règle.",
+        "Feedback : icône dans l'en-tête de chaque écran, feuille (type, message, capture en option), confirmation.",
+        "Animations validées de la mascotte : Idle V2, Bonjour V4, Je réfléchis V6, Salto du chapeau V5."
+      ],
+      "liens": [
+        { "libelle": "Ouvrir le prototype jouable", "href": "./v1/", "type": "interne", "principal": true },
+        { "libelle": "Figma · Parcours V1", "href": "https://www.figma.com/design/ngxkrN62t3j9P2eTuGZGYF/?node-id=51-38", "type": "figma" },
+        { "libelle": "Figma · Prototype V1 cliquable", "href": "https://www.figma.com/proto/ngxkrN62t3j9P2eTuGZGYF/?page-id=99%3A38&node-id=99-39&starting-point-node-id=99%3A39", "type": "figma" }
+      ]
+    },
+    {
+      "id": "v0",
+      "nom": "V0",
+      "date": "7 décembre 2026",
+      "statut": "precedente",
+      "etiquette": "Version précédente",
+      "resume": "Premier parcours de la PWA, « Le carnet du maître d'hôtel » : 12 écrans, statiques (exports PNG).",
+      "corrections": [],
+      "ajouts": [
+        "Nappe ivoire #F5F2EC et marine #1B3550, voix de Monsieur Oui en Newsreader.",
+        "Onboarding, boîte unifiée, conversation, pouce bas, Activité, Réglages, règles apprises.",
+        "Filtre WhatsApp visible avec l'étiquette « Bientôt »."
+      ],
+      "liens": [
+        { "libelle": "Voir les écrans V0", "href": "./v0/", "type": "interne", "principal": true },
+        { "libelle": "Figma · Parcours V0", "href": "https://www.figma.com/design/ngxkrN62t3j9P2eTuGZGYF/?node-id=0-1", "type": "figma" }
+      ]
+    },
+    {
+      "id": "v1-1",
+      "nom": "v1.1",
+      "date": "8 décembre 2026",
+      "statut": "exploration-non-retenue",
+      "etiquette": "Exploration non retenue",
+      "resume": "Essai de style « Itération » (bleu clair). Thomas ne la valide pas et garde la V1 comme référence.",
+      "corrections": [],
+      "ajouts": [],
+      "liens": [
+        { "libelle": "Figma · Parcours v1.1", "href": "https://www.figma.com/design/ngxkrN62t3j9P2eTuGZGYF/?node-id=75-2301", "type": "figma" }
+      ]
+    }
+  ]
+}

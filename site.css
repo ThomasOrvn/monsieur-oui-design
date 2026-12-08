@@ -1,0 +1,50 @@
+@font-face{font-family:'DM Sans';src:url('./fonts/dm-sans.woff2') format('woff2');font-weight:100 1000;font-style:normal;font-display:swap}
+@font-face{font-family:'Newsreader';src:url('./fonts/newsreader.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
+:root{color-scheme:only light;--ivoire:#F5F2EC;--marine:#1B3550;--bord:#132840;--encre:#1D2733;--gris:#5B6B7C;--ligne:#E3DDD2;--papier:#FBF7EF}
+html,body{margin:0;background:#F5F2EC!important;color:#1D2733!important;color-scheme:only light!important;overflow-x:hidden}
+body{font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}
+img,svg{max-width:100%}
+a{color:var(--marine)}
+.wrap{max-width:1040px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom))}
+.marque{display:flex;align-items:center;gap:14px}
+.marque .ic{height:64px;width:auto;display:block}
+.marque .mot{height:44px;width:auto;display:block}
+.hero{background:var(--marine);color:var(--ivoire);border-radius:24px;padding:32px 28px;margin-top:20px}
+.hero h1{font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:34px;line-height:1.15;margin:0 0 10px;color:var(--ivoire)}
+.hero p{margin:0;color:#CFE0F5;max-width:620px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;font:600 15px 'DM Sans',system-ui,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer}
+.btn-clair{background:var(--ivoire);color:var(--marine)}
+.btn-marine{background:var(--marine);color:#fff}
+.btn-blanc{background:#fff;color:var(--marine);border-color:var(--ligne)}
+.fictif{display:inline-block;font-size:12px;font-weight:500;padding:3px 9px;border-radius:6px;background:#E7EEF7;color:#24476B}
+h2.titre{font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:26px;margin:36px 0 14px}
+.cartes{display:grid;grid-template-columns:1fr;gap:18px}
+@media (min-width:820px){.cartes{grid-template-columns:1fr 1fr}}
+.carte{background:#fff;border:1px solid var(--ligne);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.carte.ref{border:2px solid var(--marine)}
+.carte-tete{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.carte h3{font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:28px;margin:0}
+.date{color:var(--gris);font-size:14px}
+.tag{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#E7EEF7;color:var(--marine)}
+.tag.prec{background:#ECE6DA;color:#4A5563}
+.carte p{margin:0}
+.carte h4{margin:6px 0 0;font-size:13px;letter-spacing:.02em;text-transform:uppercase;color:var(--gris)}
+.carte ul{margin:4px 0 0;padding-left:20px}
+.carte li{margin:4px 0}
+.liens{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}
+.liens a.secondaire{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:500}
+.explo{margin-top:22px;border:1px dashed #CFC7B8;border-radius:16px;padding:14px 18px;color:var(--gris);font-size:14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:transparent}
+.explo strong{color:#4A5563;font-weight:600}
+.explo a{display:inline-flex;align-items:center;min-height:44px}
+.pied a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+.pied{margin-top:36px;color:var(--gris);font-size:13px}
+/* galerie V0 */
+.galerie{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:18px}
+.galerie figure{margin:0;background:#fff;border:1px solid var(--ligne);border-radius:16px;padding:10px;min-width:0}
+.galerie img{display:block;width:100%;height:auto;border-radius:10px}
+.galerie figcaption{font-size:13px;color:var(--gris);padding:8px 4px 2px}
+.planche{background:#fff;border:1px solid var(--ligne);border-radius:16px;padding:10px;margin-top:18px}
+.planche img{display:block;width:100%;height:auto;border-radius:8px}
+.retour{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
